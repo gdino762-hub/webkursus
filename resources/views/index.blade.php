@@ -22,8 +22,9 @@
         .hero-nextgen::before {
             position: absolute;
             inset: 0;
-            background-color: rgba(17, 24, 39, 0.86);
+            background: linear-gradient(180deg, rgba(0,0,0,0.75), rgba(0,0,0,0.55));
             content: '';
+            z-index: 0;
         }
 
     .hero-nextgen > .container {
@@ -46,13 +47,14 @@
         }
 
         .hero-nextgen .hero-title {
-            font-size: clamp(2.2rem, 5vw, 3.5rem);
-            line-height: 1.12;
-            letter-spacing: -0.02em;
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            line-height: 1.15;
+            letter-spacing: -0.01em;
+            font-weight: 700;
         }
 
         .hero-nextgen .hero-accent {
-            color: #ffc861;
+            color: #ffdb58;
         }
 
     .hero-nextgen .hero-logo {
@@ -79,19 +81,18 @@
 
         .btn-hero-primary {
             border: 0;
-            background-color: #a86506;
+            background-color: #0d6efd;
             color: #fff;
-            font-weight: 700;
-            box-shadow: 0 10px 24px rgba(88, 51, 0, 0.2);
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            font-weight: 600;
+            box-shadow: 0 4px 12px rgba(13, 110, 253, 0.3);
+            transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
         }
 
         .btn-hero-primary:hover,
         .btn-hero-primary:focus-visible {
-            color: #fff;
-            background-color: #8a4f00;
+            background-color: #0b5ed7;
             transform: translateY(-2px);
-            box-shadow: 0 14px 30px rgba(88, 51, 0, 0.28);
+            box-shadow: 0 8px 20px rgba(13, 110, 253, 0.4);
         }
 
         .profile-section {
